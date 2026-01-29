@@ -1,0 +1,1416 @@
+═══════════════════════════════════════════════════════════════════════════════
+                    FTC AI CHATBOT - COMPREHENSIVE BUSINESS PLAN
+                          Financial Projections & Strategy
+═══════════════════════════════════════════════════════════════════════════════
+
+DOCUMENT DATE: January 28, 2026
+BUSINESS NAME: FTC Scout AI (Placeholder - You Customize)
+FOUNDER: [Your Name]
+PRODUCT: AI-powered Discord Bot + Web Platform for FTC Teams
+
+═══════════════════════════════════════════════════════════════════════════════
+SECTION 1: EXECUTIVE SUMMARY
+═══════════════════════════════════════════════════════════════════════════════
+
+BUSINESS CONCEPT:
+Create and monetize an AI-powered platform that helps FTC (FIRST Tech Challenge)
+teams with:
+  • Rules Q&A (game manual clarifications)
+  • Scouting analysis (team performance metrics)
+  • Alliance building recommendations
+  • Strategic advice
+
+TARGET MARKET: 5,000+ FTC teams in North America
+INITIAL LAUNCH: Discord Bot (free with premium features)
+FULL PRODUCT: Web app + API licensing (12-18 months)
+
+REVENUE MODEL:
+  Phase 1 (Months 1-6): Freemium Discord bot
+  Phase 2 (Months 6-12): Premium web app ($5-50/month)
+  Phase 3 (Months 12+): White-label licensing ($500-5,000/month)
+
+FINANCIAL OVERVIEW:
+  Year 1 Revenue (Conservative): $15,000-30,000
+  Year 2 Revenue (Realistic): $100,000-200,000
+  Year 3 Revenue (Optimistic): $300,000-500,000+
+
+BREAK-EVEN: Month 3-4 (if 30-50 paying teams acquired)
+
+═══════════════════════════════════════════════════════════════════════════════
+SECTION 2: MARKET ANALYSIS
+═══════════════════════════════════════════════════════════════════════════════
+
+TOTAL ADDRESSABLE MARKET (TAM):
+  • 5,200+ FTC teams registered in North America
+  • ~3,000 teams in United States
+  • Approximately 15,000 individual team members
+
+TEAM SPENDING PATTERNS:
+  Average team budget: $10,000-50,000/year
+  % allocated to software/tools: 2-5%
+  Average spend per tool: $100-500/year
+
+SERVICEABLE MARKET (SAM):
+  Conservative estimate: 1,000 teams willing to pay for scouting software
+  At $10/month average = $120,000/year market size
+  Our realistic capture: 5-10% (50-100 teams)
+
+MARKET GAPS:
+  ✗ The Blue Alliance: Free but no AI, no scouting tools
+  ✗ FTC Scout: Good but no AI analysis, steep learning curve
+  ✗ Statbotics: Excellent but narrow focus, limited FTC specifics
+  ✓ OPPORTUNITY: No platform combines AI + scouting + alliance prediction
+
+COMPETITIVE ADVANTAGES:
+  1. AI-powered (Claude) - most competitors use static rankings
+  2. Rules expertise - custom trained on FTC rules
+  3. Alliance optimization - unique recommendation engine
+  4. Early mover advantage - launching before others copy
+  5. Community first - built by FTC teams for FTC teams
+
+═══════════════════════════════════════════════════════════════════════════════
+SECTION 3: DETAILED FINANCIAL PROJECTIONS
+═══════════════════════════════════════════════════════════════════════════════
+
+PHASE 1: MONTHS 1-3 (DISCORD BOT LAUNCH)
+───────────────────────────────────────────
+
+STARTUP COSTS:
+  • Domain name (optional): $12/year
+  • LLC registration: $100-150 (one-time)
+  • Initial hosting (if needed): $0 (run locally)
+  Total startup: $150-200
+
+MONTHLY COSTS (Phase 1):
+  • Discord bot hosting (local): $0
+  • Claude API (100 questions/day): $3
+  • Domain renewal (amortized): $1
+  • Miscellaneous: $5
+  ───────────────────────
+  TOTAL: $9/month
+
+REVENUE (Phase 1):
+  • Discord bot: $0 (free tier, organic growth)
+  • Optional: Donation links, Patreon: $0-100/month (highly variable)
+  ───────────────────────
+  TOTAL: $0-100/month
+
+NET PROFIT (Phase 1): -$9 to +$91/month
+GOAL: 500+ Discord bot users, validate product-market fit
+
+───────────────────────────────────────────
+PHASE 2: MONTHS 4-12 (WEB APP + FREEMIUM)
+───────────────────────────────────────────
+
+WEB APP STARTUP COSTS:
+  • Domain: $12/year
+  • SSL certificate: $0 (Let's Encrypt, free)
+  • Web hosting (small): $50/month startup
+  • Database setup: $0 initial
+  • Web development (DIY): $0
+  Total one-time: $150-200
+
+MONTHLY COSTS (Phase 2 - Months 4-12):
+  • Web hosting (scalable): $20-50/month
+  • Database (PostgreSQL): $10-25/month
+  • Claude API (1,000 questions/day): $30
+  • Email service (Mailgun): $0-10/month
+  • Analytics (basic): $0
+  • SSL certificate: $1/month (amortized)
+  • Misc/buffer: $10
+  ───────────────────────
+  TOTAL: $71-126/month
+
+REVENUE (Phase 2 - Conservative Scenario):
+  • Discord bot (free): $0
+  • Web app Starter tier ($5/month): 20 teams = $100
+  • Web app Team tier ($15/month): 10 teams = $150
+  • Donations/tips: $20
+  ───────────────────────
+  TOTAL: $270/month
+
+NET PROFIT (Phase 2 - Conservative): $144-199/month
+PROFIT MARGIN: 59-65%
+
+REVENUE (Phase 2 - Optimistic Scenario):
+  • Web app Starter tier ($5/month): 50 teams = $250
+  • Web app Team tier ($15/month): 25 teams = $375
+  • Web app Premium tier ($50/month): 5 teams = $250
+  • Donations/API early access: $100
+  ───────────────────────
+  TOTAL: $975/month
+
+NET PROFIT (Phase 2 - Optimistic): $849-904/month
+PROFIT MARGIN: 87-93%
+
+6-MONTH AVERAGE (Phase 2):
+  Conservative revenue: $1,620 (6 months)
+  Optimistic revenue: $5,850 (6 months)
+  Realistic revenue: $3,000-4,000 (6 months)
+
+───────────────────────────────────────────
+PHASE 3: YEAR 2 (SCALING + WHITE-LABEL)
+───────────────────────────────────────────
+
+MONTHLY COSTS (Year 2):
+  • Improved hosting: $50-100/month
+  • Database scaling: $25-50/month
+  • Claude API (3,000+ questions/day): $100-150
+  • Email/communication: $20
+  • Monitoring/uptime: $10
+  • Developer time (if hiring): $0-3,000/month
+  • Miscellaneous: $20
+  ───────────────────────
+  TOTAL: $225-3,260/month (varies with hiring)
+
+REVENUE (Year 2 - Realistic):
+  • Discord bot sponsorships: $100-200/month
+  • Web app subscribers: 150-200 teams @ $12 avg = $1,800-2,400/month
+  • API access (developers): $500/month
+  • White-label licensing (2 contracts): $1,000/month
+  • Consulting/custom integrations: $200/month
+  ───────────────────────
+  TOTAL: $3,600-4,400/month
+
+ANNUAL REVENUE (Year 2): $43,200-52,800
+ANNUAL PROFIT (DIY, no hiring): $33,700-51,600
+PROFIT MARGIN: 78-98%
+
+───────────────────────────────────────────
+PHASE 4: YEAR 3+ (FULL SCALE)
+───────────────────────────────────────────
+
+REVENUE (Year 3 - Growth Scenario):
+  • Web app subscribers: 300-400 teams @ $12 avg = $3,600-4,800/month
+  • API access (5+ developers): $2,500/month
+  • White-label licensing (4 contracts): $2,000/month
+  • Premium consulting: $500/month
+  • Sponsorships/partnerships: $300/month
+  ───────────────────────
+  TOTAL: $9,200-10,600/month
+
+ANNUAL REVENUE (Year 3): $110,400-127,200
+POTENTIAL PROFIT (with 1 part-time hire): $85,000-100,000+
+
+═══════════════════════════════════════════════════════════════════════════════
+SECTION 4: DETAILED COST BREAKDOWN & OPTIMIZATION
+═══════════════════════════════════════════════════════════════════════════════
+
+API COSTS DEEP DIVE:
+───────────────────
+
+Claude API Pricing (Current):
+  • Per 1M input tokens: $3
+  • Per 1M output tokens: $15
+  • Average question: 5,000 input tokens + 1,000 output tokens
+  • Cost per question: ~$0.002 (roughly $0.003-0.005 with buffering)
+
+Usage Scenarios:
+  100 questions/day (light): $9-15/month
+  500 questions/day (moderate): $45-75/month
+  1,000 questions/day (heavy): $90-150/month
+  3,000+ questions/day (scale): $270-450/month
+
+COST REDUCTION STRATEGIES:
+
+Strategy 1: Use Free/Open-Source Models (Months 6+)
+  • Migrate to Ollama (local) or Hugging Face
+  • Cost reduction: 80-90% savings
+  • Trade-off: Slightly lower quality responses
+  • Implementation time: 40-60 hours
+  • Feasibility: HIGH (can run on cheap VPS)
+
+Strategy 2: Hybrid Approach (Recommended)
+  • Use free models for simple rules lookups
+  • Use Claude for complex scouting analysis only
+  • Cost reduction: 50-70% savings
+  • Implementation time: 20-30 hours
+  • Feasibility: HIGH
+
+Strategy 3: Batch Processing
+  • Process team data in batches instead of real-time
+  • Use scheduled jobs (overnight analysis)
+  • Cost reduction: 30-40% savings
+  • Implementation time: 10-15 hours
+  • Feasibility: HIGH
+
+RECOMMENDED: Implement Strategy 2 by Month 6
+  Estimated API cost reduction: $20-80/month
+  Annual savings: $240-960
+
+HOST COST OPTIMIZATION:
+
+Hosting Options Ranked:
+  1. LOCAL (Months 1-6): $0/month
+     ✓ Free, simple
+     ✗ Limited scalability
+  
+  2. REPLIT (Months 6-12): $7/month (hacker plan)
+     ✓ Cheap, includes database
+     ✗ Limited performance
+  
+  3. RAILWAY (Months 12+): $20-50/month
+     ✓ Good performance, pay-as-you-go
+     ✓ PostgreSQL included
+     ✗ Slightly pricier
+  
+  4. HEROKU (Alternative): $50-500/month
+     ✓ Reliable, scalable
+     ✗ More expensive
+  
+  5. AWS (Scale): $50-200/month
+     ✓ Most scalable
+     ✗ Complex, more expensive
+
+RECOMMENDATION: Start local → Replit (month 6) → Railway (month 12)
+
+═══════════════════════════════════════════════════════════════════════════════
+SECTION 5: PRICING STRATEGY
+═══════════════════════════════════════════════════════════════════════════════
+
+TIER 1: FREE (Discord Bot)
+───────────────────────────
+Features:
+  • Unlimited rules questions
+  • Basic strategy tips
+  • CTA: "Want advanced analysis?"
+Goal: 500-1,000 users for organic marketing + feedback
+Monetization: Upsell to paid tiers + sponsorships
+
+TIER 2: STARTER ($5/month)
+──────────────────────────
+Target: Smaller teams (less serious competition focus)
+Features:
+  • Everything in Free
+  • 50 scouting analyses/month
+  • Team comparison tools
+  • Basic alliance suggestions
+  • Email support
+Annual commitment: $5 × 12 = $60/year (slight discount)
+
+TIER 3: TEAM ($15/month)
+────────────────────────
+Target: Mid-tier teams (active at competitions)
+Features:
+  • Everything in Starter
+  • Unlimited scouting analyses
+  • Advanced alliance predictions
+  • Match replay analysis
+  • Historical trend tracking
+  • Discord priority support
+Annual commitment: $15 × 12 = $162/year
+
+TIER 4: PREMIUM ($50/month)
+────────────────────────────
+Target: Serious contenders + coaches/scouts
+Features:
+  • Everything in Team
+  • API access for custom tools
+  • Bulk team analysis
+  • Private Discord community
+  • Quarterly coaching calls
+  • Custom report generation
+Annual commitment: $50 × 12 = $540/year
+
+TIER 5: ENTERPRISE (Custom Pricing)
+────────────────────────────────────
+Target: Tournament organizers, districts, coaching services
+Features:
+  • White-label solution
+  • Custom branding
+  • Bulk team seats
+  • Live tournament integration
+  • Priority support + SLA
+Pricing model:
+  • Base: $500/month + per-team fees
+  • OR flat licensing: $2,000-5,000/month
+
+PRICING JUSTIFICATION:
+  • Starter: $60/year = ~$0.16/day for a serious team (reasonable)
+  • Team: $180/year = college textbook equivalent
+  • Premium: $600/year = less than team's robot servos cost
+  • Enterprise: $6,000/year = <1% of typical tournament budget
+
+PRICE SENSITIVITY ANALYSIS:
+  If you raise Starter to $8: lose 10-20% of users
+  If you keep Starter at $5: capture market share
+  Recommendation: Start at $5, raise to $8 after 6 months
+
+═══════════════════════════════════════════════════════════════════════════════
+SECTION 6: HOW TO OFFER FREE VERSION WITHOUT API COSTS
+═══════════════════════════════════════════════════════════════════════════════
+
+PROBLEM: Claude API costs money for every question
+SOLUTION: Offer free tier without killing your budget
+
+STRATEGY 1: LOCAL AI MODEL (Recommended for Free Tier)
+────────────────────────────────────────────────────────
+Approach:
+  • Use Ollama (open-source) or local Llama2
+  • Run on cheap server ($5-10/month)
+  • Zero per-question costs
+  • Quality: 85-90% of Claude
+
+Implementation:
+  1. Download Ollama: https://ollama.ai
+  2. Run model locally: ollama run llama2
+  3. API calls same format, just different endpoint
+  4. Cost: ~$5-10/month hosting only
+
+Code example:
+```
+// Free tier: Use local Ollama
+const response = await fetch('http://localhost:11434/api/generate', {
+  method: 'POST',
+  body: JSON.stringify({
+    model: 'llama2',
+    prompt: userQuestion
+  })
+});
+
+// Premium: Use Claude (better quality)
+const response = await fetch('https://api.anthropic.com/v1/messages', {
+  method: 'POST',
+  body: JSON.stringify({...})
+});
+```
+
+STRATEGY 2: CACHED RESPONSES (Hybrid Approach)
+──────────────────────────────────────────────
+Idea:
+  • Pre-generate answers for 100+ common FTC questions
+  • Store in database (free)
+  • Only use Claude for unique questions
+  • Cost reduction: 80-90%
+
+Common questions to pre-cache:
+  • "What are ranking points?"
+  • "How do I calculate team strength?"
+  • "Best alliance strategies"
+  • All 50+ game manual rules
+
+Implementation:
+  1. Build "FAQ database" of pre-answered questions
+  2. On user question: check database first
+  3. If not found: use Claude (charged to Premium tier)
+  4. Cost: Negligible for most common questions
+
+STRATEGY 3: RATE LIMITING (Budget Control)
+────────────────────────────────────────────
+Approach:
+  • Free users: 5 questions/day (max $0.15 cost/user)
+  • Premium: Unlimited
+  • Cost per free user: ~$5/year max
+  • With 500 free users: $2,500/year (manageable)
+
+STRATEGY 4: SPONSOR-SUPPORTED
+──────────────────────────────
+Idea:
+  • Show small robot team sponsors in the bot
+  • Local sponsorship deals: $100-500/month each
+  • Use sponsorship revenue to cover free tier API costs
+
+Example partners:
+  • Local maker spaces
+  • Robotics shops (AndyMark, VEXpro)
+  • Colleges recruiting FTC teams
+  • Corporate sponsors (VEX, First)
+
+RECOMMENDED APPROACH:
+  Months 1-3: Use free tier (cheap local Ollama)
+  Months 4-6: Mix of cached responses + Ollama
+  Months 6+: Selective Claude use for Premium tier
+  RESULT: Free tier available at virtually $0 cost
+
+═══════════════════════════════════════════════════════════════════════════════
+SECTION 7: IMPLEMENTATION TIMELINE & MILESTONES
+═══════════════════════════════════════════════════════════════════════════════
+
+PHASE 1: LAUNCH (WEEKS 1-4)
+────────────────────────────
+Week 1:
+  ☐ Set up Discord Developer account
+  ☐ Create Discord bot (already done!)
+  ☐ Deploy bot to production environment
+  ☐ Test with friends/team
+  
+Week 2:
+  ☐ Create marketing materials (Twitter, Discord communities)
+  ☐ Post in 10 major FTC Discord servers
+  ☐ Share on Reddit (r/FTC, r/FirstRobotics)
+  ☐ Goal: 100 bot joins
+
+Week 3:
+  ☐ Gather feedback from early users
+  ☐ Fix bugs, improve responses
+  ☐ Add 3-5 new commands based on feedback
+  ☐ Goal: 300+ bot joins
+
+Week 4:
+  ☐ Finalize v1.0 of bot
+  ☐ Create help documentation
+  ☐ Launch official website landing page (simple)
+  ☐ Goal: 500+ bot joins
+
+TARGET METRICS (End of Phase 1):
+  • 500+ Discord bot users
+  • 50+ questions per day
+  • 90%+ satisfaction rating
+
+───────────────────────────────────────────
+PHASE 2: WEB APP BETA (WEEKS 5-12)
+───────────────────────────────────────────
+Week 5-6: Build MVP Web App
+  ☐ Set up hosting (Replit or Railway)
+  ☐ Create user authentication system
+  ☐ Build team dashboard UI
+  ☐ Connect Claude API to web app
+
+Week 7-8: Scouting Features
+  ☐ Build team search/import tool
+  ☐ Create scouting analysis page
+  ☐ Add comparison tools
+  ☐ Build export/report feature
+
+Week 9-10: Testing & Refinement
+  ☐ Close beta with 20-30 teams
+  ☐ Gather feedback
+  ☐ Fix critical bugs
+  ☐ Improve performance
+
+Week 11-12: Marketing & Launch
+  ☐ Create launch video
+  ☐ Announce on social media
+  ☐ Offer early adoption discounts ($3/month first month)
+  ☐ Goal: 50+ paid signups
+
+TARGET METRICS (End of Phase 2):
+  • 50+ paying teams
+  • $270/month recurring revenue
+  • 2,000+ monthly active users
+
+───────────────────────────────────────────
+PHASE 3: GROWTH & FEATURES (MONTHS 4-6)
+───────────────────────────────────────────
+Month 4:
+  ☐ Add alliance prediction algorithm
+  ☐ Implement team match history tracking
+  ☐ Create admin dashboard
+  ☐ Goal: 100+ paying teams
+
+Month 5:
+  ☐ Add API for developers
+  ☐ Build integrations (Slack, Discord embeds)
+  ☐ Launch email newsletter
+  ☐ Goal: 150+ paying teams
+
+Month 6:
+  ☐ Optimize costs (migrate some to open-source models)
+  ☐ Start white-label pitch to tournament orgs
+  ☐ Create case studies
+  ☐ Goal: 200+ paying teams + first enterprise deal
+
+TARGET METRICS (End of Phase 3):
+  • 200+ paying teams ($2,400/month recurring)
+  • 1 enterprise licensing deal ($500-1,000/month)
+  • $35,000+ cumulative revenue
+
+───────────────────────────────────────────
+PHASE 4: SCALE (MONTHS 7-12)
+───────────────────────────────────────────
+Months 7-9:
+  ☐ Hire part-time support person
+  ☐ Expand white-label partnerships (target 2-3 more)
+  ☐ Add team coaching resources
+  ☐ Goal: 300+ paying teams
+
+Months 10-12:
+  ☐ Add tournament integration features
+  ☐ Create certification program
+  ☐ Expand API marketplace
+  ☐ Goal: 400+ paying teams
+
+TARGET METRICS (Year 1 End):
+  • 400+ paying teams ($4,800+/month)
+  • 3-4 enterprise licenses ($2,000+/month)
+  • $50,000-80,000 annual revenue
+  • $35,000-60,000 profit
+
+═══════════════════════════════════════════════════════════════════════════════
+SECTION 8: MARKETING STRATEGY (BUDGET & CHANNELS)
+═══════════════════════════════════════════════════════════════════════════════
+
+PHASE 1 MARKETING (MONTHS 1-3): ORGANIC GROWTH, $0 BUDGET
+────────────────────────────────────────────────────────────
+Channel 1: Reddit
+  • Post in r/FTC, r/FirstRobotics, r/robotics
+  • Link to Discord bot
+  • Share tips + bot benefits
+  • Time investment: 3-5 hours
+  • Expected reach: 200-500 clicks
+
+Channel 2: Discord Communities
+  • Join 20+ FTC team/regional Discord servers
+  • Introduce bot in #resources or #tools channels
+  • Don't spam, provide genuine value
+  • Time investment: 5-10 hours
+  • Expected reach: 300-800 joins
+
+Channel 3: Social Media (Twitter/X)
+  • Create Twitter account for product
+  • Tweet daily tips about FTC scouting
+  • Share bot updates and user testimonials
+  • Use hashtags: #FTC #FirstRobotics #DECODE2025
+  • Time investment: 30 min/day
+  • Expected reach: 100-300 followers/month
+
+Channel 4: Word of Mouth
+  • Tell your team friends about bot
+  • Ask early users to share with their teams
+  • Create referral reward (bonus features)
+  • Time investment: 2-3 hours
+  • Expected reach: 200-400 organic
+
+TOTAL ORGANIC REACH (Phase 1): 800-2,000+ bot joins
+COST: $0 (your time only)
+
+───────────────────────────────────────────────────────────────
+PHASE 2 MARKETING (MONTHS 4-6): HYBRID (ORGANIC + SMALL PAID)
+───────────────────────────────────────────────────────────────
+BUDGET: $500/month ($1,500 total)
+
+Channel 1: Facebook/Instagram Ads ($300/month)
+  Target audience: FTC team members ages 14-60
+  Interest-based: FIRST, robotics, team sports
+  Ad copy: "Get AI scouting analysis in seconds"
+  CPC: $0.50-2.00
+  Expected conversions: 30-60 signups/month
+  ROI: Very positive (if 2-3 convert to paid)
+
+Channel 2: Google Ads ($100/month)
+  Keywords: "FTC scouting", "FIRST robotics analysis", "team ratings"
+  Landing page: Simple landing page with demo
+  Expected clicks: 30-50
+  Expected conversions: 2-5 paying customers
+
+Channel 3: FTC Discord Sponsorships ($100/month)
+  Sponsor 2-3 popular FTC Discord servers
+  Show ad in #announcements once/week
+  Cost per server: $50
+  Expected reach: 5,000-20,000 members
+  Expected signups: 20-50
+
+Total Phase 2 Marketing:
+  Cost: $500/month
+  Expected new users: 80-150
+  Expected revenue impact: +$200-400/month
+  ROI: 40-80%
+
+───────────────────────────────────────────────────────────────
+PHASE 3 MARKETING (MONTHS 7-12): GROWTH PHASE
+───────────────────────────────────────────────
+BUDGET: $1,000-2,000/month
+
+Additional Channels:
+  1. Sponsor regional competitions ($1,000 each)
+     • Booth at 2-3 tournaments
+     • Free bot access at tournament
+     • Expected reach: 200-500 teams/event
+  
+  2. Email marketing to bot users
+     • Send weekly tips to 1,000+ users
+     • 5-10% click-through rate
+     • Expected conversions: 5-15 per week
+  
+  3. YouTube tutorials
+     • Create 10-15 videos on scouting tips
+     • Embed bot usage tutorials
+     • Expected reach: 500-2,000 views/month
+     • Time: 20 hours (DIY)
+  
+  4. Partnerships with robotics channels
+     • Collaborate with YouTubers
+     • Cross-promote with robotics blogs
+     • Time: 10-15 hours
+
+TOTAL MARKETING YEAR 1:
+  Months 1-3: $0 (organic)
+  Months 4-6: $1,500 paid
+  Months 7-12: $8,000-12,000 paid
+  Total Year 1: $9,500-13,500
+
+EXPECTED USERS BY END YEAR 1:
+  Discord bot: 1,500-3,000 active
+  Paying web app users: 200-400
+  Annual revenue: $40,000-80,000
+  Annual marketing cost: ~$10,000
+  Marketing ROI: 400-700%
+
+═══════════════════════════════════════════════════════════════════════════════
+SECTION 9: REVENUE DIVERSIFICATION STREAMS (YEAR 2+)
+═══════════════════════════════════════════════════════════════════════════════
+
+STREAM 1: SAAS SUBSCRIPTIONS (Core Business)
+──────────────────────────────────────────────
+Pricing: $5-50/month per team
+Users: 200-400 teams by end Year 1
+Annual revenue: $25,000-50,000
+Growth rate: 20-30% year-over-year
+Reliability: Medium (churn risk from free alternatives)
+
+STREAM 2: API ACCESS FOR DEVELOPERS
+────────────────────────────────────
+Idea: Other platforms can use your scouting AI
+Pricing: Tiered
+  • Tier 1 (Hobbyist): $20/month for 1,000 API calls
+  • Tier 2 (Business): $100/month for 10,000 calls
+  • Tier 3 (Enterprise): $500+/month unlimited
+Users: 2-5 developers by end Year 1
+Annual revenue: $500-2,000
+Growth potential: HIGH (becomes main revenue stream)
+
+STREAM 3: WHITE-LABEL LICENSING
+─────────────────────────────────
+Idea: Sell platform to tournament organizers, districts
+Pricing: $1,000-5,000/month per customer
+Includes: Branded website, team management, analysis
+Customer examples:
+  • State tournament organizations
+  • District-level sponsorships
+  • Large robotics coaching companies
+Customers by Year 1: 1-2
+Annual revenue: $12,000-60,000
+Growth potential: VERY HIGH (can add 5+ customers by Year 3)
+
+STREAM 4: CORPORATE SPONSORSHIPS
+─────────────────────────────────
+Idea: Robot companies sponsor your platform
+Sponsors: AndyMark, VEXpro, Rev Robotics, colleges recruiting teams
+Sponsorship level: $500-2,000/month
+Placement: Logo in bot, footer on website, newsletter mention
+Sponsors by Year 1: 1-2
+Annual revenue: $6,000-24,000
+Growth potential: MEDIUM-HIGH
+
+STREAM 5: CONSULTING & CUSTOM INTEGRATIONS
+──────────────────────────────────────────
+Services:
+  • Custom scouting system for tournaments
+  • Training for teams on how to use platform
+  • Integration with existing systems
+Pricing: $100-500/hour
+Projects per year: 2-5
+Annual revenue: $5,000-20,000
+Growth potential: LOW but high profit margin
+
+STREAM 6: TRAINING & CERTIFICATION
+──────────────────────────────────
+Idea: Create "FTC Scouting Certification"
+Content: Video course + practice exams
+Pricing: $50 per certification
+Sells: 10-20 certs per month
+Annual revenue: $6,000-12,000
+Growth potential: LOW-MEDIUM (seasonal)
+
+TOTAL REVENUE PROJECTION (Year 2):
+  SaaS subscriptions: $40,000 (200 teams × $12/month)
+  API access: $5,000
+  White-label licensing: $36,000 (3 customers × $1,000/month)
+  Sponsorships: $12,000 (2 sponsors × $500/month)
+  Consulting: $8,000
+  Certifications: $8,000
+  ──────────────────
+  TOTAL: $109,000
+
+ANNUAL PROFIT (Year 2): $70,000-85,000 (after costs)
+
+═══════════════════════════════════════════════════════════════════════════════
+SECTION 10: COMPETITIVE ANALYSIS
+═══════════════════════════════════════════════════════════════════════════════
+
+DIRECT COMPETITORS:
+
+1. THE BLUE ALLIANCE (thebluealliance.com)
+   Strengths:
+     • Huge community + historical data
+     • Free forever
+     • Covers FRC + FTC
+   Weaknesses:
+     • No AI analysis
+     • Limited strategy advice
+     • Complex UX for beginners
+   Your advantage: AI-powered, easier to use
+
+2. FTC SCOUT (ftcscout.org)
+   Strengths:
+     • FTC-specific
+     • Clean interface
+     • Volunteer community
+   Weaknesses:
+     • No AI analysis
+     • Limited team interaction
+     • Development is slow
+   Your advantage: AI insights, modern tools
+
+3. STATBOTICS (statbotics.io)
+   Strengths:
+     • Sophisticated ranking algorithm
+     • Good predictions
+     • FRC focus (expanding to FTC)
+   Weaknesses:
+     • Not designed for casual users
+     • No rules explanation
+     • Expensive to hire
+   Your advantage: Beginner-friendly, rules-focused
+
+INDIRECT COMPETITORS:
+   • Discord bots for robotics (very few)
+   • Generic sports analysis tools (not FTC-specific)
+   • Manual scouting spreadsheets (free but tedious)
+
+YOUR COMPETITIVE MOAT (Why You Win):
+   1. AI-powered responses (only you have this)
+   2. Rules expertise (custom trained)
+   3. Alliance optimization (unique)
+   4. Early mover (launch before TBA/Statbotics copy)
+   5. Community-first approach (built by FTC teams)
+
+RISK: TBA or Statbotics add AI (possible in Year 2-3)
+MITIGATION: Build loyal user base now, add features they don't
+            Focus on user experience and community
+
+═══════════════════════════════════════════════════════════════════════════════
+SECTION 11: GROWTH STRATEGIES & CUSTOMER ACQUISITION
+═══════════════════════════════════════════════════════════════════════════════
+
+TARGET CUSTOMER PROFILES:
+
+Profile 1: Serious Competitive Team (35% of market)
+  • 10-20 members, $10,000+ budget
+  • Scout actively, want competitive advantage
+  • Willing to pay $15-50/month
+  • Decision maker: Team captain or coach
+  • Acquisition channel: Discord, Reddit, tournaments
+  • Messaging: "Get the competitive edge with AI analysis"
+
+Profile 2: Casual Fun Team (45% of market)
+  • 5-10 members, $2,000-5,000 budget
+  • Scout occasionally, focus on fun
+  • Willing to pay $5-15/month
+  • Decision maker: Team member or mentor
+  • Acquisition channel: Discord, organic
+  • Messaging: "Make scouting easy and fun"
+
+Profile 3: Coach/Scout Professional (15% of market)
+  • Coaches multiple teams
+  • Want professional tools
+  • Willing to pay $50-200/month
+  • Decision maker: Coach
+  • Acquisition channel: Direct sales, partnerships
+  • Messaging: "Professional scouting at your fingertips"
+
+Profile 4: Tournament Organizers (5% of market)
+  • Run competitions
+  • Want to improve participant experience
+  • Willing to pay $1,000-5,000/month
+  • Decision maker: Director
+  • Acquisition channel: Direct sales, conferences
+  • Messaging: "Elevate your tournament with live analytics"
+
+ACQUISITION STRATEGY:
+
+For Profiles 1-2 (Teams):
+  • Phase 1: Organic (Discord, Reddit)
+  • Phase 2: Paid ads ($500-1,000/month)
+  • Phase 3: Tournament sponsorships
+  • Expected CAC: $10-30 per customer
+  • LTV (lifetime value): $120-600 (1-5 years)
+
+For Profile 3 (Coaches):
+  • Direct outreach (email, LinkedIn)
+  • Create case studies
+  • Expected CAC: $50-100
+  • LTV: $1,200-3,000
+
+For Profile 4 (Tournament Orgs):
+  • Trade show presence
+  • Direct sales calls
+  • Demo at competitions
+  • Expected CAC: $500-1,000
+  • LTV: $12,000-60,000 (long contracts)
+
+VIRAL GROWTH TRIGGERS:
+
+Trigger 1: Referral Incentives
+  • Refer a team → both get 1 month free
+  • Estimated viral coefficient: 0.3-0.5 (30-50% referral rate)
+  • Impact: 15-20% faster growth
+
+Trigger 2: Tournament Gamification
+  • At tournaments: "See your team's AI ranking"
+  • Display on large screens during events
+  • Encourage teams to scan QR code to see more
+  • Expected signups per tournament: 20-50
+
+Trigger 3: Content Marketing
+  • YouTube videos: "How to use AI for scouting"
+  • Blog posts: "Rules clarifications explained"
+  • Podcasts: "Scouting with AI" interview shows
+  • Expected organic reach: 500-2,000/month
+
+═══════════════════════════════════════════════════════════════════════════════
+SECTION 12: OPERATIONAL PLAN & TEAM STRUCTURE
+═══════════════════════════════════════════════════════════════════════════════
+
+MONTHS 1-6: Solo Founder
+────────────────────────
+Roles you'll wear:
+  • CEO/Founder
+  • Product Manager
+  • Backend Developer
+  • Frontend Developer
+  • Marketing
+  • Customer Support
+  • Operations
+
+Time allocation:
+  • Development: 30 hours/week
+  • Marketing: 10 hours/week
+  • Support: 5 hours/week
+  • Operations: 5 hours/week
+  • Total: 50 hours/week (typical startup)
+
+Tools you'll use:
+  • VS Code (development)
+  • Discord (community)
+  • Stripe (payments)
+  • Airtable (CRM)
+  • GitHub (version control)
+  • Linear/Notion (project management)
+
+MONTHS 6-12: Hire Part-Time Support
+────────────────────────────────────
+New hire: Customer Support Person
+  • Salary: $2,000/month (part-time, 20 hours/week)
+  • Responsibilities:
+    - Answer customer questions
+    - Manage Discord community
+    - Gather feedback
+    - Create documentation
+  - Impact: Frees you up 15 hours/week for development
+
+Updated time allocation:
+  • Development: 35 hours/week
+  • Marketing: 10 hours/week
+  • Operations: 5 hours/week
+  • Total: 50 hours/week
+
+YEAR 2: Build Team
+──────────────────
+Hires:
+  1. Full-time Backend Developer
+     Salary: $60,000/year
+     Responsibility: APIs, database, optimization
+  
+  2. Full-time Frontend Developer (or contract)
+     Salary: $50,000/year or $5,000/month contract
+     Responsibility: Web interface, mobile
+  
+  3. Part-time Marketing
+     Salary: $1,500/month (10 hours/week)
+     Responsibility: Ads, content, partnerships
+
+Total payroll: $128,000-130,000/year
+Expected revenue: $100,000-150,000
+Profit: -$30,000 to +$20,000 (break-even with growth)
+
+Note: This assumes you've validated the business works before hiring
+
+INFRASTRUCTURE & TOOLS:
+
+Essential (Months 1-3):
+  • GitHub ($0 - free)
+  • Discord bot hosting ($0 - local)
+  • Claude API ($30/month)
+  • Total: $30/month
+
+Needed (Months 4-6):
+  • Web hosting ($20/month)
+  • Database ($10/month)
+  • Email service ($10/month)
+  • Domain ($1/month)
+  • Stripe for payments ($0 + 2.9% + $0.30 per transaction)
+  • Analytics ($10/month)
+  • Total: $51/month
+
+Scaling (Months 7-12):
+  • Same as above, possibly upgraded
+  • Add CDN ($10/month)
+  • Add monitoring tools ($20/month)
+  • Total: ~$80/month
+
+═══════════════════════════════════════════════════════════════════════════════
+SECTION 13: RISK ANALYSIS & MITIGATION
+═══════════════════════════════════════════════════════════════════════════════
+
+RISK 1: Market Size Too Small
+──────────────────────────────
+Risk: Only 5,000 FTC teams, may not be enough for million-dollar business
+Probability: MEDIUM (but still profitable at smaller scale)
+Mitigation:
+  • Expand to FRC (much larger market, 6,000+ teams)
+  • Expand internationally (Canada, Australia have FTC)
+  • Partner with other robotics programs
+  • Use as stepping stone to acquisition by larger company
+
+RISK 2: Competitors Copy Your Idea
+────────────────────────────────────
+Risk: TBA or Statbotics add AI features in Year 2-3
+Probability: HIGH (big players might copy)
+Mitigation:
+  • Build loyal user base now (first-mover advantage)
+  • Focus on user experience (easier to use = stickier)
+  • Build community (hard to compete with)
+  • Add features faster than competitors
+  • Acquire customers before they do
+
+RISK 3: Claude API Becomes Expensive
+──────────────────────────────────────
+Risk: Anthropic raises prices, cutting into margins
+Probability: MEDIUM-LOW
+Mitigation:
+  • Plan to migrate to open-source models by Month 6
+  • Use hybrid approach (cheap models for simple Qs)
+  • Keep API costs 20-30% of revenue max
+  • Negotiate volume discounts with Anthropic
+  • Have backup plan ready
+
+RISK 4: Users Expect Better Than Beta
+───────────────────────────────────────
+Risk: Free competitors may be "good enough"
+Probability: MEDIUM
+Mitigation:
+  • Make your AI responses significantly better
+  • Focus on ease of use (people pay for convenience)
+  • Build community and engagement
+  • Offer 7-day free trial for paid tiers
+  • Get testimonials from early paying customers
+
+RISK 5: Tournament/FIRST Doesn't Like Your Product
+────────────────────────────────────────────────────
+Risk: FIRST could ask you to stop, or restrict you
+Probability: LOW
+Mitigation:
+  • Only use publicly available data (FTC Scout, TBA)
+  • Don't access tournament systems without permission
+  • Work with tournament organizers officially
+  • Build relationships with FIRST leadership
+  • Have terms of service that comply with rules
+
+RISK 6: Burnout (You Working 60+ Hours/Week)
+──────────────────────────────────────────────
+Risk: Solo founder can burn out by Month 6
+Probability: HIGH
+Mitigation:
+  • Hire support person earlier (Month 4, not 6)
+  • Set working hours (don't work 24/7)
+  • Build in 2-4 weeks vacation/time off
+  • Have accountability partner (mentor, co-founder)
+  • Recognize this is temporary (hire team in Year 2)
+
+RISK 7: Revenue Growth Slower Than Expected
+──────────────────────────────────────────────
+Risk: Only 50 paying teams by Month 6 instead of 200
+Probability: MEDIUM-HIGH
+Mitigation:
+  • Have 6 months cash runway minimum
+  • Reduce costs if needed (cut marketing, delays hiring)
+  • Pivot marketing channels if one isn't working
+  • Get customer feedback early
+  • Consider pricing adjustment (lower or raise)
+
+═══════════════════════════════════════════════════════════════════════════════
+SECTION 14: SUCCESS METRICS & KPIs TO TRACK
+═══════════════════════════════════════════════════════════════════════════════
+
+PHASE 1 METRICS (Months 1-3):
+──────────────────────────────
+Primary KPIs:
+  ☐ Discord bot users: Target 500 (measure: /stats command)
+  ☐ Questions per day: Target 100+ (measure: API logs)
+  ☐ User satisfaction: Target 4.0/5.0 (measure: surveys)
+  ☐ Bot engagement: Target 20% daily active (measure: Discord)
+
+Secondary KPIs:
+  ☐ Cost per user: Should be <$0.10
+  ☐ Time to first response: <2 seconds
+  ☐ Error rate: <1% of responses
+  ☐ Marketing reach: 2,000+ impressions/month
+
+Target completion: 500 active users, ready for web app
+
+───────────────────────────────────────────
+PHASE 2 METRICS (Months 4-6):
+──────────────────────────────
+Primary KPIs:
+  ☐ Paying customers: Target 50 (measure: Stripe)
+  ☐ Monthly recurring revenue (MRR): Target $270
+  ☐ Customer acquisition cost (CAC): Target <$30
+  ☐ Lifetime value (LTV): Target >$300 (10:1 ratio)
+  ☐ Churn rate: Target <5% monthly
+
+Secondary KPIs:
+  ☐ Feature adoption: Track usage of each feature
+  ☐ Support tickets: <5% customer complaint rate
+  ☐ Retention: 90%+ users log in monthly
+  ☐ NPS (Net Promoter Score): Target >40
+
+Target completion: 50+ paying teams, $270 MRR
+
+───────────────────────────────────────────
+PHASE 3 METRICS (Months 7-12):
+──────────────────────────────
+Primary KPIs:
+  ☐ Paying customers: 200+
+  ☐ MRR: $2,400+
+  ☐ CAC: <$30 (sustainable)
+  ☐ LTV:CAC Ratio: >5:1 (healthy)
+  ☐ Annual revenue: $30,000+
+
+Secondary KPIs:
+  ☐ Growth rate: 20%+ month-over-month
+  ☐ Feature requests: Track top 5
+  ☐ API signups: 2-5 developers
+  ☐ Enterprise leads: 2-3 in pipeline
+
+Target completion: $30,000+ annual revenue, break-even
+
+═══════════════════════════════════════════════════════════════════════════════
+SECTION 15: LEGAL & BUSINESS SETUP CHECKLIST
+═══════════════════════════════════════════════════════════════════════════════
+
+IMMEDIATE (Before Launch):
+──────────────────────────
+☐ Register business name (if not personal brand)
+☐ Create professional email (firstname@ftcscoutai.com)
+☐ Set up GitHub for version control
+☐ Read terms of service for: Discord, Claude, FTC Scout
+☐ Ensure compliance with FIRST's terms
+
+MONTH 1:
+────────
+☐ Register LLC ($100-200 one-time)
+  • Choose your state (Delaware or your home state)
+  • File articles of organization
+  • Get EIN from IRS (free)
+
+☐ Open business bank account ($0-25)
+  • Link to Stripe for payments
+  • Separate business and personal finances
+
+☐ Create Terms of Service ($0 or $200 for lawyer)
+  • Use template (iubenda.com, termly.com)
+  • Cover: payment, refunds, privacy, liability
+
+☐ Create Privacy Policy ($0)
+  • Disclose what user data you collect
+  • Required by law (GDPR, CCPA)
+  • Use auto-generator or template
+
+☐ Set up business insurance ($0-300/year)
+  • General liability insurance
+  • Errors & omissions insurance
+  • Not required but recommended
+
+MONTH 2-3:
+──────────
+☐ Trademark your name (if serious about business)
+  • Cost: $225-400 per trademark
+  • Process: 4-6 months
+  • Only needed if you plan to scale
+
+☐ Set up accounting system
+  • Use Stripe reporting (free)
+  • Track expenses in spreadsheet
+  • Consider accountant help later
+
+☐ Document code ownership
+  • Ensure you own all code/IP
+  • Use consistent license (MIT, GPL)
+  • Document third-party libraries used
+
+ONGOING:
+────────
+☐ Save 25-30% of profit for taxes
+  • Estimated quarterly payments due
+  • Consult CPA at $50,000 revenue
+  
+☐ Keep records for 7 years
+  • All invoices
+  • All expenses
+  • Bank statements
+  
+☐ Update privacy/terms as you evolve
+  • Change when you add features
+  • Review annually
+
+═══════════════════════════════════════════════════════════════════════════════
+SECTION 16: FINANCIAL FORECASTING (5-YEAR OUTLOOK)
+═══════════════════════════════════════════════════════════════════════════════
+
+YEAR 1 (2026):
+──────────────
+Q1 (Jan-Mar):
+  • Users: 0 → 500
+  • Revenue: $0
+  • Costs: $100-200
+  • Net: -$100-200
+
+Q2 (Apr-Jun):
+  • Users: 500 → 1,500
+  • Revenue: $0-500 (few paying)
+  • Costs: $500 (Replit + API)
+  • Net: -$500
+
+Q3 (Jul-Sep):
+  • Users: 1,500 → 2,500
+  • Revenue: $1,500-2,000 (50+ paying teams)
+  • Costs: $1,000 (hosting + API + ads)
+  • Net: $500-1,000
+
+Q4 (Oct-Dec):
+  • Users: 2,500 → 3,500
+  • Revenue: $3,000-4,000 (200+ paying teams)
+  • Costs: $1,500 (hosting + API + ads + support)
+  • Net: $1,500-2,500
+
+YEAR 1 TOTAL:
+  • Users: 3,500+
+  • Revenue: $4,500-6,500
+  • Costs: $3,100
+  • Net Profit: $1,400-3,400
+  • Status: "Sustainable but pre-scale"
+
+───────────────────────────────────────────────────
+YEAR 2 (2027):
+──────────────
+Q1-Q4 Average:
+  • Users: 3,500 → 8,000+
+  • MRR: $3,000-4,000 (SaaS subscriptions)
+  • MRR: $500-1,000 (white-label + API)
+  • Total monthly revenue: $3,500-5,000
+  • Costs: $1,500-2,000 (hiring support person)
+  • Monthly net: $2,000-3,500
+
+YEAR 2 TOTAL:
+  • Revenue: $42,000-60,000
+  • Costs: $25,000
+  • Net Profit: $17,000-35,000
+  • Status: "Growing profitable business"
+
+───────────────────────────────────────────────────
+YEAR 3 (2028):
+──────────────
+Assumptions:
+  • Hired 1-2 developers
+  • Expanded to FRC market
+  • Added 3-5 enterprise customers
+
+Annual revenue: $120,000-200,000
+Annual costs: $80,000-100,000
+Net profit: $40,000-100,000
+Status: "Viable business supporting team"
+
+───────────────────────────────────────────────────
+YEAR 4-5 (2029-2030):
+──────────────────────
+Possible outcomes:
+  A) Continue organic growth
+     • Revenue: $200,000-500,000
+     • Profit: $100,000-300,000
+     • Team: 5-8 people
+
+  B) Acquired by larger company
+     • Sale price: $500,000-2,000,000
+     • Timing: Likely Year 3-4
+     • Outcome: Exit with profit
+
+  C) Partnership with FIRST/TBA
+     • Revenue share model
+     • Potential: $50,000-100,000+ annually
+     • Outcome: Sustainable long-term
+
+═══════════════════════════════════════════════════════════════════════════════
+SECTION 17: ACTION PLAN FOR THIS WEEK
+═══════════════════════════════════════════════════════════════════════════════
+
+THIS WEEK:
+──────────
+☐ Day 1: Get Discord & Claude API keys set up
+  Task: 2 hours
+  Result: Bot ready to test locally
+
+☐ Day 2: Deploy bot to production
+  Task: 2 hours
+  Result: Bot online, accept invites
+
+☐ Day 3: Create landing page
+  Task: 3 hours (use simple template from notion.so)
+  Result: Shareable link
+
+☐ Day 4: Create marketing content
+  Task: 3 hours
+  • Write 5 Reddit/Discord posts
+  • Create 5 Twitter posts
+  Result: Content ready to share
+
+☐ Day 5: Launch day!
+  Task: 4 hours
+  • Post in 10 Discord servers
+  • Submit to Reddit
+  • Post on Twitter
+  • Email friends/team
+  Result: 100+ bot joins target
+
+WEEK 2:
+───────
+☐ Gather feedback from first 50 users
+  • 1:1 DM interviews (30 min each)
+  • Ask what they like/dislike
+  • Note feature requests
+
+☐ Create social media schedule
+  • Daily Twitter tips
+  • Weekly scouting tutorial
+  • Monthly feature update
+
+☐ Plan web app MVP
+  • Wireframe basic interface
+  • Plan database schema
+  • Create development timeline
+
+═══════════════════════════════════════════════════════════════════════════════
+SECTION 18: CONCLUSION & KEY TAKEAWAYS
+═══════════════════════════════════════════════════════════════════════════════
+
+SUMMARY:
+Your FTC AI chatbot has genuine potential to become a profitable business:
+
+✓ Market exists (5,000+ FTC teams)
+✓ No direct AI competitor (yet)
+✓ Can bootstrap with minimal investment ($150-500 Year 1)
+✓ Realistic path to $100,000+ annual revenue by Year 2
+✓ Low operational complexity to start
+✓ Multiple revenue streams (SaaS + API + licensing)
+
+REALISTIC OUTCOMES (Pick One):
+
+Scenario A: Lifestyle Business (Low Risk)
+  • Keep as side project (10 hours/week)
+  • Target: 100-200 paying teams
+  • Annual revenue: $15,000-30,000/year
+  • Effort: Moderate
+  • Timeline: Sustain indefinitely
+
+Scenario B: Growth Business (Medium Risk)
+  • Grow to 300-500 paying teams
+  • Add team (2-3 people)
+  • Annual revenue: $50,000-150,000/year
+  • Effort: High (50+ hours/week Year 1)
+  • Timeline: 18-24 months to scale
+
+Scenario C: VC-Funded Startup (High Risk)
+  • Raise $50,000-100,000 funding
+  • Hire team of 3-5
+  • Target: 1,000+ users, $500,000+ revenue
+  • Effort: Extremely high
+  • Timeline: 3-5 years, then exit or fold
+
+MY RECOMMENDATION:
+Start with Scenario B (Growth Business). Here's why:
+  • Minimal startup capital required
+  • Bootstrapped = you keep 100% equity
+  • Month 3-4 you'll know if it works
+  • Can always adjust course
+  • By Year 2 you'll make $20,000-35,000 profit
+
+SUCCESS FACTORS:
+  1. Launch quickly (this week/next week)
+  2. Get real user feedback early
+  3. Iterate based on what teams actually need
+  4. Don't over-engineer (MVP first)
+  5. Focus on user experience (not just features)
+  6. Build community (Discord, Twitter, word-of-mouth)
+  7. Be patient with growth (takes time)
+
+FAILURE MODES TO AVOID:
+  ✗ Spending too much on marketing before product-market fit
+  ✗ Over-engineering features nobody wants
+  ✗ Burning out by working 80+ hours/week alone
+  ✗ Ignoring customer feedback
+  ✗ Copying competitors instead of being unique
+  ✗ Launching and disappearing (consistency matters)
+
+═══════════════════════════════════════════════════════════════════════════════
+
+═══════════════════════════════════════════════════════════════════════════════
+SECTION 19: LEGAL COMPLIANCE & TERMS OF SERVICE
+═══════════════════════════════════════════════════════════════════════════════
+
+COMPLIANCE CHECKLIST:
+
+Affiliation & Branding:
+  ☐ Never claim to be "official FIRST" or "official FTC"
+  ☐ Don't use FIRST/FTC logos without written permission
+  ☐ Use language: "Built for FTC teams" or "FTC-focused"
+  ☐ Include disclaimer: "Not affiliated with FIRST Tech Challenge"
+
+Data & Privacy:
+  ☐ Create and publish Privacy Policy (see separate file)
+  ☐ Create and publish Terms of Service (see separate file)
+  ☐ Get explicit consent before storing user data
+  ☐ Don't sell or share user email lists
+  ☐ Clearly disclose what data you collect
+  ☐ Provide option to delete account/data
+
+API Usage:
+  ☐ Review FTC Scout TOS before using their data
+  ☐ Review The Blue Alliance TOS before using their data
+  ☐ Credit both platforms in documentation
+  ☐ Link to official sites
+  ☐ Respect rate limits
+  ☐ Don't misrepresent data source
+
+Discord & Stripe:
+  ☐ Follow Discord TOS for bot usage
+  ☐ Don't use Discord to spam users
+  ☐ Clearly disclose bot is not official Discord product
+  ☐ Follow Stripe payment processing rules
+  ☐ Don't store payment info (let Stripe handle it)
+
+Game Rules:
+  ☐ Can analyze & explain public game manuals
+  ☐ Don't copy/republish entire manual verbatim
+  ☐ Fair use covers educational explanation
+  ☐ Reference official rules when in doubt
+
+RECOMMENDED DISCLAIMER (Add to Website/Bot):
+
+"FTC Scout AI is an independent project built by FTC community members.
+We are not affiliated with, endorsed by, or officially connected to FIRST, 
+FIRST Tech Challenge, The Blue Alliance, or FTC Scout.
+
+We use publicly available data for analysis and educational purposes.
+FIRST, FTC, and related logos are trademarks of For Inspiration and 
+Recognition of Technology (FIRST)."
+
+═══════════════════════════════════════════════════════════════════════════════
+
+Document prepared for: FTC Scout AI Business Planning
+Last updated: January 28, 2026
+Total pages: ~22
+Recommended review frequency: Monthly
+
+For questions or refinements, reference the specific section number.
+
+═══════════════════════════════════════════════════════════════════════════════
